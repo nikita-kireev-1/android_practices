@@ -16,4 +16,5 @@
     <string name="todo_pending">Статус: не выполнена</string>
     <string name="todo_not_found">Задача не найдена</string>
     <string name="todo_loading_error">Не удалось загрузить задачи</string>
+    <string name="home_title">Стартовый экран</string>
 </resources>
