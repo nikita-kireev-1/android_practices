@@ -14,6 +14,11 @@ android {
         applicationId = "com.example.module3"
         minSdk = 26
         targetSdk = 37
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
         versionCode = 1
         versionName = "1.0"
 
