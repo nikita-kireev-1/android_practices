@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Module3</string>
+    <string name="back">Назад</string>
+    <string name="cards_title">Карточки</string>
+    <string name="counter_title">Счётчик</string>
+    <string name="increment">Увеличить на 1</string>
+    <string name="open_details">Открыть Details</string>
+    <string name="details_title">Details</string>
+    <string name="details_message">Этот экран открыт с главного экрана Home.</string>
+    <string name="adaptive_title">Адаптивный экран</string>
+    <string name="places_title">Места для прогулок</string>
+    <string name="todo_list_title">TodoList</string>
+    <string name="todo_detail_title">Детали задачи</string>
+    <string name="todo_toggle_description">Готовность задачи «%1$s»</string>
+    <string name="todo_completed">Статус: выполнена</string>
+    <string name="todo_pending">Статус: не выполнена</string>
+    <string name="todo_not_found">Задача не найдена</string>
+    <string name="todo_loading_error">Не удалось загрузить задачи</string>
+</resources>
